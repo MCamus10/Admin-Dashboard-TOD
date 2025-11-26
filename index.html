@@ -12,26 +12,32 @@
 <body>
     <div id="container">
         <div id="sidebar">
-            <h2>Dashboard</h2>
-            <ul>
-                <li>Home</li>
-                <li>Profile</li>
-                <li>Messages</li>
-                <li>History</li>
-                <li>Tasks</li>
-                <li>Communities</li>
+            <div id="sidebar-title">
+                <img id="dash-img" alt="dashboard" src="./images/dashboard.svg"/>
+                <h2>Dashboard</h2>
+            </div>
+            <ul class="sidebar-list">
+                <li><img class="sdbr-img" src="./images/home.svg"/>Home</li>
+                <li><img class="sdbr-img" src="./images/profile.svg"/>Profile</li>
+                <li><img class="sdbr-img" src="./images/message.svg"/>Messages</li>
+                <li><img class="sdbr-img" src="./images/history.svg"/>History</li>
+                <li><img class="sdbr-img" src="./images/tasks.svg"/>Tasks</li>
+                <li><img class="sdbr-img" src="./images/communities.svg"/>Communities</li>
             </ul>
-            <ul>
-                <li>Stetings</li>
-                <li>Support</li>
-                <li>Privacy</li>
+            <ul class="sidebar-list">
+                <li><img class="sdbr-img" src="./images/settings.svg"/>Stetings</li>
+                <li><img class="sdbr-img" src="./images/support.svg"/>Support</li>
+                <li><img class="sdbr-img" src="./images/privacy.svg"/>Privacy</li>
             </ul>
         </div>
 
         <div id="header">
-            <p>"search bar"</p>
+            <div id="search-bar">
+                <img src="./images/magnify.svg"/>
+                <input type="search" placeholder="Search..." />
+            </div>
             <div id="user">
-                <div>"bell"</div>
+                <img src="./images/bell.svg" />
                 <div id="user-picture-small">"user picture"</div>
                 <p>Morgan Oakley</p>
             </div>
@@ -48,18 +54,66 @@
         </div>
         <div id="main-content">
             <div id="projects">
-                <p>Your Projects</p>
+                <h3>Your Projects</h3>
                 <div id="projects-container">
-                    <div class="card">PROJECT 1</div>
-                    <div class="card">PROJECT 2</div>
-                    <div class="card">PROJECT 3</div>
-                    <div class="card">PROJECT 4</div>
-                    <div class="card">PROJECT 5</div>
-                    <div class="card">PROJECT 6</div>
+                    <div class="card">
+                        <h3>Super Cool Project</h3>
+                        <p>Some text...</p>
+                        <div class="card-btns">
+                            <img alt="favorites" src="./images/favorites.svg"/>
+                            <img alt="inspect" src="./images/inspect.svg"/>
+                            <img alt="share" src="./images/share.svg"/>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Super Cool Project</h3>
+                        <p>Some text...</p>
+                        <div class="card-btns">
+                            <img alt="favorites" src="./images/favorites.svg"/>
+                            <img alt="inspect" src="./images/inspect.svg"/>
+                            <img alt="share" src="./images/share.svg"/>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Super Cool Project</h3>
+                        <p>Some text...</p>
+                        <div class="card-btns">
+                            <img alt="favorites" src="./images/favorites.svg"/>
+                            <img alt="inspect" src="./images/inspect.svg"/>
+                            <img alt="share" src="./images/share.svg"/>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Super Cool Project</h3>
+                        <p>Some text...</p>
+                        <div class="card-btns">
+                            <img alt="favorites" src="./images/favorites.svg"/>
+                            <img alt="inspect" src="./images/inspect.svg"/>
+                            <img alt="share" src="./images/share.svg"/>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Super Cool Project</h3>
+                        <p>Some text...</p>
+                        <div class="card-btns">
+                            <img alt="favorites" src="./images/favorites.svg"/>
+                            <img alt="inspect" src="./images/inspect.svg"/>
+                            <img alt="share" src="./images/share.svg"/>
+                        </div>
+                    </div>
+                    <div class="card">
+                        <h3>Super Cool Project</h3>
+                        <p>Some text...</p>
+                        <div class="card-btns">
+                            <img alt="favorites" src="./images/favorites.svg"/>
+                            <img alt="inspect" src="./images/inspect.svg"/>
+                            <img alt="share" src="./images/share.svg"/>
+                        </div>
+                    </div>
                 </div>
             </div>
             <div id="announcement-container">
-                <p>Announcements</p>
+                <h3>Announcements</h3>
                 <div class="generic-container">
                     <div class="announcement">Announcement 1</div>
                     <div class="announcement">Announcement 2</div>
@@ -67,7 +121,7 @@
                 </div>
             </div>
             <div id="trending-container">
-                <p>Trending</p>
+                <h3>Trending</h3>
                 <div class="generic-container">
                     <div class="trending">Trending 1</div>
                     <div class="trending">Trending 2</div>
